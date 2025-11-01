@@ -1,0 +1,35 @@
+body {
+    font-family:Arial;
+    background:#f8fafc;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    height:100vh;
+    margin:0;
+}
+
+.conv {
+    background:white;
+    padding:18px;
+    border-radius:8px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.06);width:420px;text-align:center;
+}
+
+.fila {
+    display:flex;
+    gap:8px;
+    margin:8px 0;
+}
+
+input,select,button {
+    padding:8px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+button {
+    background:#007bff;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
